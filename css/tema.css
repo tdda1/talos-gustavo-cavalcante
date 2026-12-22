@@ -228,8 +228,9 @@ html[data-modo="claro"] .cf{background:radial-gradient(60% 40% at 80% 34%,rgba(1
 .cf-num{margin-top:18px;font:300 clamp(30px,9vw,40px)/1 var(--serifa);font-variation-settings:"opsz" 144;letter-spacing:-.02em;color:var(--tinta)}
 
 /* ===== vinheta e rodapé ===== */
-.vin-nome{font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.03em;white-space:normal;text-align:center;font-size:clamp(40px,11vw,76px);line-height:.95}
-.vin-sub{letter-spacing:.2em;padding:0 .3em;white-space:normal;overflow:visible;text-align:center;max-width:84vw;color:var(--apoio)}
+/* o nome da vinheta cabe DENTRO do anel (o anel tem min(74vw, 62vh, 520px)): o arco não passa sobre o "e" de Cavalcante */
+.vin-nome{font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.03em;white-space:normal;text-align:center;font-size:calc(min(74vw,62vh,520px) * .105);line-height:.95}
+.vin-sub{letter-spacing:.2em;padding:0 .3em;white-space:normal;overflow:visible;text-align:center;max-width:calc(min(74vw,62vh,520px) * .8);color:var(--apoio)}
 .rod-nome{font-weight:300;font-style:italic;letter-spacing:-.03em}
 /* telas baixas (até 680 px): no fim da página o topo fixo (PRÉVIA e modo) ficaria sobre o título da chamada; o rodapé
    ocupa a tela menos a altura do topo, e no fim só ele aparece embaixo do topo */

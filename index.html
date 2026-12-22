@@ -33,7 +33,7 @@
 try{if(location.search.indexOf("sem-vinheta")>-1||location.hash.length>1)return;var v=null;try{v=sessionStorage.getItem("l07-vinheta")}catch(e){}if(v==="1")return;try{sessionStorage.setItem("l07-vinheta","1")}catch(e){}d.className+=" vin-on"+(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches?" vin-calma":"");var ok=function(){d.className+=" fontes"};try{Promise.race([document.fonts.load("500 40px 'Fraunces'"),new Promise(function(r){setTimeout(r,1200)})]).then(ok,ok)}catch(e){ok()}}catch(e){}})(document.documentElement);</script>
 <link rel="preload" as="image" href="assets/retrato.webp" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="css/base.css?v=f07e823c">
-<link rel="stylesheet" href="css/tema.css?v=5e2d7b37">
+<link rel="stylesheet" href="css/tema.css?v=f5fdfb5a">
 <!-- sem JavaScript tudo funciona, menos a troca de versão (o botão some); carregamento e vinheta não existem -->
 <noscript><style>.modo,.vin{display:none!important}</style></noscript>
 </head>
