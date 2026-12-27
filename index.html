@@ -1,300 +1,78 @@
 <!doctype html>
-<html lang="pt-BR" data-modo="escuro" data-cursor="anel" data-fundo="profundo" data-secoes="abertas">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gustavo Cavalcante | Vendas e liderança de times · Página de links</title>
-<meta name="description" content="Gustavo Cavalcante, mentor de vendas e gestão comercial: mentoria para vendedores e líderes, o funil de vendas, conteúdo, eventos e WhatsApp.">
-<meta name="theme-color" content="#0A1A33">
-<!-- PRÉVIA: fora dos buscadores -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta property="og:type" content="profile">
+<title>Gustavo Cavalcante · Mentoria, conteúdos e agenda</title>
+<meta name="description" content="Gestão é olhar o funil. Mentoria de vendas e gestão comercial com Gustavo Cavalcante, 19 anos vendendo.">
+<meta name="theme-color" content="#0d0806">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Gustavo Cavalcante">
-<meta property="og:title" content="Gustavo Cavalcante | Vendas e liderança de times">
-<meta property="og:description" content="“Fé, família e liderança humana.”">
-<meta property="og:image" content="https://tdda1.github.io/talos-gustavo-cavalcante/assets/og.jpg">
-<meta property="og:url" content="https://tdda1.github.io/talos-gustavo-cavalcante/">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<!-- antes da primeira pintura:
-     (1) a versão escolhida, clara ou escura (a escura é a padrão); ?modo=claro ou ?modo=escuro mostra uma versão só
-         naquela visita, sem guardar a escolha no aparelho (para fotografar e revisar);
-     (2) carregamento + vinheta, uma vez por sessão: nas visitas seguintes a página abre direto.
-         Não tocam com ?sem-vinheta nem com endereço de seção (#). Com movimento reduzido, só um apagar de 0,5 s.
-         A subida do nome espera as fontes, no máximo 1,2 s.
-     Sem este script não há vinheta: a abertura aparece direto. -->
-<script>(function(d){try{var q=location.search.match(/[?&]modo=(claro|escuro)\b/),m=q?q[1]:localStorage.getItem("l07-modo");if(m==="escuro"||m==="claro")d.setAttribute("data-modo",m)}catch(e){}
-try{if(location.search.indexOf("sem-vinheta")>-1||location.hash.length>1)return;var v=null;try{v=sessionStorage.getItem("l07-vinheta")}catch(e){}if(v==="1")return;try{sessionStorage.setItem("l07-vinheta","1")}catch(e){}d.className+=" vin-on"+(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches?" vin-calma":"");var ok=function(){d.className+=" fontes"};try{Promise.race([document.fonts.load("500 40px 'Fraunces'"),new Promise(function(r){setTimeout(r,1200)})]).then(ok,ok)}catch(e){ok()}}catch(e){}})(document.documentElement);</script>
-<link rel="preload" as="image" href="assets/retrato.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="css/base.css?v=f07e823c">
-<link rel="stylesheet" href="css/tema.css?v=f5fdfb5a">
-<!-- sem JavaScript tudo funciona, menos a troca de versão (o botão some); carregamento e vinheta não existem -->
-<noscript><style>.modo,.vin{display:none!important}</style></noscript>
+<meta property="og:title" content="Gustavo Cavalcante · Gestão é olhar o funil">
+<meta property="og:description" content="Mentoria para quem vende e para quem lidera, com 19 anos de vendas.">
+<meta property="og:image" content="https://tdda1.github.io/talos-gustavo-cavalcante/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fotos/gustavo.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="pagina.css">
+<script>(c=>{c.add('js');if(location.hash)return;c.add('carregando');try{sessionStorage.getItem('gustavo-carga')?c.add('breve'):sessionStorage.setItem('gustavo-carga',1)}catch(e){}setTimeout(()=>c.remove('carregando','breve','chegou','abrindo'),9000)})(document.documentElement.classList)</script>
 </head>
 <body>
+<a class="pular" href="#conteudos">Ir direto para os conteúdos</a>
+<main>
+<section id="abertura">
+  <canvas id="parede" aria-hidden="true"></canvas>
+  <div id="carga" aria-hidden="true"><b style="--i:0"><i></i></b><b style="--i:1"><i></i></b><b style="--i:2"><i></i></b><b style="--i:3"><i></i></b><b style="--i:4"><i></i></b><b style="--i:5"><i></i></b><b style="--i:6"><i></i></b><b style="--i:7"><i></i></b><b style="--i:8"><i></i></b><b style="--i:9"><i></i></b><b style="--i:10"><i></i></b><b style="--i:11"><i></i></b><b style="--i:12"><i></i></b><b style="--i:13"><i></i></b><b style="--i:14"><i></i></b></div>
+  <img id="r" src="sombra.webp" alt="" width="600" height="786">
+  <img id="g" src="fotos/gustavo.webp" alt="Gustavo Cavalcante, de camiseta branca, olhando para você" width="1600" height="2095">
+  <div id="veu" aria-hidden="true"></div>
+  <div id="mesa"></div>
+  <header><span>Gustavo Cavalcante<br><i>19 anos vendendo</i></span><span>Mentor de vendas<br><i>e gestão comercial</i></span></header>
+  <h1><span>Gestão é</span><span>olhar o&nbsp;funil.</span></h1>
+  <p id="conta"><b>15 atendidos, 8 em reunião, 7 propostas.</b><br><span>Passe o dedo na parede e dobre a base.</span></p>
+  <p id="conto" aria-hidden="true"><span></span><span></span></p>
+</section>
 
-<!-- a seta (desenho escolhido pelo tema; no hover e no foco o traço cresce e a ponta avança) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="i-seta" viewBox="0 0 32 12" overflow="visible">
-    <path d="M2 6H25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" vector-effect="non-scaling-stroke" style="transform-origin:2px 6px;transform:scaleX(var(--seta-s,1))"/>
-    <path d="M20.5 1.5 25 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="transform:translateX(var(--seta-x,0px))"/>
-  </symbol>
-</svg>
+<nav id="guia" aria-label="Nesta página"><a href="#conteudos">Conteúdos</a><a href="#mentorias">Mentorias</a><a href="#mais">Mais</a><a href="#contato">Contato</a></nav>
 
-<!-- CARREGAMENTO + VINHETA (uma vez por sessão): o nome sobe de dentro da máscara, o contador e a barra mostram o
-     progresso real; depois o anel de luz se desenha em volta do nome e a cortina sobe abrindo a página.
-     "Pular" ou qualquer toque, tecla ou rolagem leva direto à página. A abertura já está pintada atrás. -->
-<div class="vin" id="vin">
-  <svg class="vin-anel" viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle class="vin-aro" cx="100" cy="100" r="96" pathLength="1" transform="rotate(-90 100 100)"/></svg>
-  <div class="vin-txt" aria-hidden="true">
-    <div class="vin-nome"><span>Gustavo Cavalcante</span></div>
-    <div class="vin-sub"><span>Vendas e liderança de times</span></div>
+<section id="conteudos" class="muro">
+  <h2>Cada quadro abre um conteúdo.</h2>
+  <div class="quadros" data-parede="1"><div class="q inteiro" id="q-reel"><i class="brilho"></i><button class="filme" type="button"><span class="m " style="aspect-ratio: 9 / 16;"><video src="funil.mp4" preload="none" playsinline=""></video><img loading="lazy" decoding="async" alt="Gustavo Cavalcante ao microfone" src="funil-capa.webp"><i class="andou"></i></span><span class="lg"><strong class="gr">Gestão não é cobrar meta no fim do mês.</strong><span>Ouvir o Gustavo, 47 segundos</span></span></button></div><a class="q metade" id="q-arte" href="https://www.instagram.com/p/DhGczmOE8Wv/" target="_blank" rel="noopener"><i class="brilho"></i><span class="m " style="aspect-ratio: 4 / 5;"><img loading="lazy" decoding="async" alt="" src="fotos/arte-2027.webp"></span><span class="lg"><b>2027 vai ser o ano de quem vende bem</b><span>Carrossel no Instagram</span></span></a><a class="q metade" id="q-lideranca" href="https://www.instagram.com/p/DgdW8tYsRx8/" target="_blank" rel="noopener"><i class="brilho"></i><span class="m " style="aspect-ratio: 4 / 5;"><img loading="lazy" decoding="async" alt="" src="fotos/post-lideranca.webp"></span><span class="lg"><b>Antes de cobrar, avalie a liderança</b><span>Post no Instagram</span></span></a><div class="q inteiro" id="q-funil"><i class="brilho"></i><div class="m funil"><strong class="gr">Meça o seu funil</strong><p>Arraste cada luz até o seu número da semana.</p><div class="faixa" tabindex="0" role="slider" aria-label="atendidos" aria-valuemin="0" aria-valuemax="60" aria-valuenow="15" style="--v: 0.25;"><b>15</b><span>atendidos</span><i></i><u></u></div><div class="faixa" tabindex="0" role="slider" aria-label="em reunião" aria-valuemin="0" aria-valuemax="60" aria-valuenow="8" style="--v: 0.13333333333333333;"><b>8</b><span>em reunião</span><i></i><u></u></div><div class="faixa" tabindex="0" role="slider" aria-label="propostas" aria-valuemin="0" aria-valuemax="60" aria-valuenow="7" style="--v: 0.11666666666666667;"><b>7</b><span>propostas</span><i></i><u></u></div><output>De cada 10 atendidos, 5 chegam à reunião. De cada 10 reuniões, 9 viram proposta. A maior perda está antes da reunião.</output><a target="_blank" rel="noopener" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Medi%20o%20meu%20funil%20na%20sua%20p%C3%A1gina%3A%2015%20atendidos%2C%208%20em%20reuni%C3%A3o%20e%207%20propostas.%20Quero%20falar%20sobre%20isso.">Mostrar meu funil ao Gustavo</a></div></div><div class="q metade" id="q-cultura"><i class="brilho"></i><span class="m papel"><strong class="gr">“Cultura é o que você tolera.</strong><small>Aprendi isso com o Bernardinho e carrego para o meu time.”</small></span></div><div class="q metade" id="q-livros"><i class="brilho"></i><span class="m numero"><strong class="gr">24</strong><small>livros lidos no primeiro semestre. A meta de leitura foi batida.</small></span></div><div class="q inteiro" id="q-trajeto"><i class="brilho"></i><span class="m " style="aspect-ratio: 4 / 5;"><img loading="lazy" decoding="async" alt="Gustavo Cavalcante de braços cruzados, sorrindo" src="fotos/ensaio-6.webp"></span><span class="lg"><strong class="gr">“Em 19 anos vendendo, aprendi que técnica sem energia não fecha, e energia sem resiliência não dura.”</strong></span></div><div class="q inteiro" id="q-agenda"><i class="brilho"></i><span class="m papel agenda"><strong class="gr">Com o time</strong><dl><div><dt>Outubro de 2026</dt><dd>Clube dos Campeões: os melhores do trimestre, no Estádio Mané Garrincha</dd></div><div><dt>Outubro de 2026</dt><dd>Encontro de Líderes</dd></div><div><dt>Toda sexta</dt><dd>Role play: o time treina atendimento e negociação</dd></div></dl></span></div><!--/1--></div>
+</section>
+
+<section id="mentorias">
+  <div id="dupla">
+    <img src="fotos/ensaio-4.webp" alt="Gustavo trabalhando no notebook" width="1066" height="1421" loading="lazy">
+    <div id="lado"><img src="fotos/ensaio-5.webp" alt="Gustavo à mesa, olhando para você" width="1066" height="1421" loading="lazy"></div>
+    <div id="divisa" role="slider" tabindex="0" aria-label="Arraste a luz entre a mentoria de quem vende e a de quem lidera" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"></div>
   </div>
-  <div class="vin-base" aria-hidden="true"><span class="vin-num" id="vin-num">0</span><i class="vin-barra"><b id="vin-barra"></b></i></div>
-  <button class="vin-pular" id="vin-pular" type="button">Pular</button>
-</div>
-
-<a class="pular" href="#links">Pular para o conteúdo</a>
-
-<!-- fios verticais: quase invisíveis, somem nas pontas e ocupam a tela inteira -->
-<div class="fios" aria-hidden="true"></div>
-
-<!-- TOPO: transparente e sem caixa; a etiqueta fixa de PRÉVIA numa ponta e o ícone de versão na outra -->
-<div class="topo" id="topo-bar">
-  <span class="previa">PRÉVIA</span>
-  <button class="ic modo" id="modo" type="button" aria-label="Mudar para a versão clara">
-    <svg class="i-lua" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a7.6 7.6 0 1 0 10.2 10.2Z"/></svg>
-    <svg class="i-sol" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
-  </button>
-</div>
-
-<div class="col">
-<!-- O conteúdo da coluna é gerado a partir dos dados da página (não edite à mão entre os marcadores).
-     É a versão publicada: a página abre montada, sem depender de JavaScript. -->
-<!-- lk:inicio -->
-<header class="ab" id="topo" style="--fig-r:0.6726">
-  <div class="ab-cena">
-    <div class="conj">
-      <div class="anel-mov" id="anel" aria-hidden="true"><i class="anel"></i></div>
-      <div class="disco"><div class="ab-par" id="par"><div class="ab-masc">
-        <img class="ab-fig" src="assets/retrato.webp" alt="Gustavo Cavalcante de frente, sorrindo e olhando para a câmera, de braços cruzados, com camisa verde-sálvia." width="900" height="1338" decoding="async" fetchpriority="high">
-      </div></div></div>
-    </div>
-  </div>
-  <div class="ab-txt">
-    <p class="ab-chapeu">Mentor de vendas · gestão comercial</p>
-    <h1 class="ab-nome" aria-label="Gustavo Cavalcante"><span class="lin" aria-hidden="true"><span class="l" style="--i:0">G</span><span class="l" style="--i:1">u</span><span class="l" style="--i:2">s</span><span class="l" style="--i:3">t</span><span class="l" style="--i:4">a</span><span class="l" style="--i:5">v</span><span class="l" style="--i:6">o</span></span> <span class="lin" aria-hidden="true"><em><span class="l" style="--i:5">C</span><span class="l" style="--i:6">a</span><span class="l" style="--i:7">v</span><span class="l" style="--i:8">a</span><span class="l" style="--i:9">l</span><span class="l" style="--i:10">c</span><span class="l" style="--i:11">a</span><span class="l" style="--i:12">n</span><span class="l" style="--i:13">t</span><span class="l" style="--i:14">e</span></em></span></h1>
-    <p class="ab-linha">“Fé, família e liderança humana.”</p>
-    <a class="bt ab-bt" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20como%20funciona%20a%20mentoria." target="_blank" rel="noopener">Quero conhecer a mentoria <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
-    <a class="ver" href="#links">Ver os links <i aria-hidden="true"></i></a>
-  </div>
-</header>
-
-<main id="links" tabindex="-1">
-<div class="trilho">
-
-<section class="sec tom-b" id="numeros" aria-labelledby="t-numeros">
-  <span class="etq rv">Em números</span>
-  <h2 class="rv tit" id="t-numeros"><span class="pal"><span style="--i:0">O</span></span> <span class="pal"><span style="--i:1">caminho</span></span> <span class="pal"><span style="--i:2">até</span></span> <span class="pal"><span style="--i:3"><em>aqui.</em></span></span></h2>
-  <dl class="nums">
-    <div class="num rv" style="--i:0"><dt class="num-v"><b>19</b> <em>anos</em></dt><dd class="num-r">de carreira em vendas</dd></div>
-    <div class="num rv" style="--i:1"><dt class="num-v"><b>24</b> <em>livros</em></dt><dd class="num-r">lidos no 1º semestre: a meta de leitura foi batida</dd></div>
-    <div class="num rv" style="--i:2"><dt class="num-v"><b>3,4</b> <em>mil</em></dt><dd class="num-r">pessoas acompanham o meu Instagram</dd></div>
-  </dl>
+  <div id="escolha"><button type="button" data-v="1">Para quem vende</button><button type="button" data-v="0">Para quem lidera</button></div>
+  <div id="textos"><article><h2>Para quem vende</h2><p>Rotina e energia de quem atende todo dia, o “não” que vem logo cedo e o caminho do primeiro contato à proposta.</p><q>Constância não é fazer tudo perfeito. É não parar.</q><a href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20conhecer%20a%20mentoria%20para%20vendedores." target="_blank" rel="noopener">Quero vender com método</a></article><article class="fora"><h2>Para quem lidera</h2><p>Escuta e feedback ao liderado, indicadores acompanhados de perto e a rota corrigida na hora certa.</p><q>Equipe fraca nem sempre é problema de vendedor. Às vezes, é falta de liderança.</q><a href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20conhecer%20a%20mentoria%20para%20l%C3%ADderes%20comerciais." target="_blank" rel="noopener">Quero cuidar do meu time</a></article><!--/textos--></div>
 </section>
 
-<section class="sec lado-d" id="mentoria-vendas" aria-labelledby="t-mentoria-vendas">
-  <h2 class="etq rv" id="t-mentoria-vendas">Mentoria · vendas</h2>
-  <div class="casa painel rv">
-    <span class="casa-foto"><img src="assets/mentoria-vendedores.webp" alt="Gustavo Cavalcante sentado num sofá claro, sorrindo para a câmera, de camisa verde-sálvia." width="1066" height="1066" loading="lazy" decoding="async"></span>
-    <p class="casa-nome">Para vendedores</p>
-    <p class="casa-txt">Para quem está no atendimento todos os dias e quer chegar mais longe no próprio funil.</p>
-    <ul class="casa-lista"><li>Rotina e energia de quem vende</li><li>O “não” que vem logo cedo</li><li>Do primeiro contato à proposta</li></ul>
-  </div>
+<section id="mais" class="muro">
+  <h2>Ainda cabe muito nesta parede.</h2>
+  <p class="aviso">Exemplos do que o link pode reunir. O Gustavo escolhe, troca e publica pelo painel.</p>
+  <div class="quadros" data-parede="2"><button class="q inteiro" id="q-aulas" type="button"><i class="brilho"></i><span class="m des"><svg viewBox="0 0 340 190" aria-hidden="true"><rect class="f" x="24" y="24" width="180" height="116"></rect><path d="M98 60l36 22-36 22z"></path><path class="f" d="M24 160h180"></path><path d="M24 160h64"></path><g class="f"><rect x="228" y="24" width="88" height="50"></rect><rect x="228" y="90" width="88" height="50"></rect></g><path d="M264 40l14 9-14 9zM264 106l14 9-14 9zM228 160h88"></path></svg></span><span class="lg"><b>Aulas gravadas</b><span class="ex">Ver exemplo</span></span></button><button class="q metade" id="q-podcast" type="button"><i class="brilho"></i><span class="m des"><svg viewBox="0 0 140 140" aria-hidden="true"><path d="M14 57V67"></path><path d="M22 51V73"></path><path d="M30 45V79"></path><path d="M38 54V70"></path><path d="M46 40V84"></path><path d="M54 32V92"></path><path d="M62 47V77"></path><path d="M70 36V88"></path><path d="M78 27V97"></path><path d="M86 42V82"></path><path d="M94 33V91"></path><path d="M102 49V75"></path><path d="M110 43V81"></path><path d="M118 53V71"></path><path d="M126 57.5V66.5"></path><path class="f" d="M14 116h112"></path><path d="M14 116h46"></path></svg></span><span class="lg"><b>Podcast</b><span class="ex">Ver exemplo</span></span></button><button class="q metade" id="q-planilha" type="button"><i class="brilho"></i><span class="m des"><svg viewBox="0 0 140 140" aria-hidden="true"><path class="f" d="M24 18h92v104H24zM24 44h92M24 70h92M24 96h92"></path><path d="M34 31h72M44 57h52M52 83h36M60 109h20"></path></svg></span><span class="lg"><b>Planilha do funil</b><span class="ex">Ver exemplo</span></span></button><button class="q metade" id="q-palestra" type="button"><i class="brilho"></i><span class="m " style="aspect-ratio: 4 / 5;"><img loading="lazy" decoding="async" alt="" src="fotos/estudio-banqueta.webp"></span><span class="lg"><b>Palestras</b><span class="ex">Ver exemplo</span></span></button><button class="q metade" id="q-depoimentos" type="button"><i class="brilho"></i><span class="m des"><svg viewBox="0 0 140 140" aria-hidden="true"><path d="M60 40c-20 4-32 18-32 38v22h30V74H44c0-10 6-17 16-20zM114 40c-20 4-32 18-32 38v22h30V74H98c0-10 6-17 16-20z"></path></svg></span><span class="lg"><b>Quem já fez</b><span class="ex">Ver exemplo</span></span></button><button class="q inteiro" id="q-turma" type="button"><i class="brilho"></i><span class="m des"><svg viewBox="0 0 340 170" aria-hidden="true"><path class="f" d="M24 26h292v124H24zM24 56h292"></path><path d="M60 16v20M280 16v20"></path><g class="f"><path d="M50 78h14"></path><path d="M96 78h14"></path><path d="M142 78h14"></path><path d="M188 78h14"></path><path d="M234 78h14"></path><path d="M280 78h14"></path><path d="M50 104h14"></path><path d="M96 104h14"></path><path d="M142 104h14"></path><path d="M188 104h14"></path><path d="M280 104h14"></path><path d="M50 130h14"></path><path d="M96 130h14"></path><path d="M142 130h14"></path><path d="M188 130h14"></path><path d="M234 130h14"></path><path d="M280 130h14"></path></g><circle cx="241" cy="104" r="15"></circle><path d="M234 104l5 5 9-10"></path></svg></span><span class="lg"><b>Próxima turma</b><span class="ex">Ver exemplo</span></span></button><!--/2--></div>
 </section>
 
-<section class="sec tom-b" id="mentoria-lideres" aria-labelledby="t-mentoria-lideres">
-  <h2 class="etq rv" id="t-mentoria-lideres">Mentoria · liderança</h2>
-  <div class="casa painel rv">
-    <span class="casa-foto"><img src="assets/mentoria-lideres.webp" alt="Gustavo Cavalcante à mesa de trabalho, com o notebook aberto, sorrindo para a câmera." width="1066" height="1066" loading="lazy" decoding="async"></span>
-    <p class="casa-nome">Para líderes comerciais</p>
-    <p class="casa-txt">Para quem lidera um time comercial: presença, indicadores e exemplo antes da cobrança.</p>
-    <ul class="casa-lista"><li>Escuta e feedback ao liderado</li><li>Indicadores acompanhados de perto</li><li>Corrigir a rota na hora certa</li></ul>
-  </div>
+<section id="contato">
+  <a id="ultima" target="_blank" rel="noopener"><strong>A última luz é a sua.</strong><span>Falar com o Gustavo no WhatsApp</span></a>
 </section>
-
-<section class="sec lado-d" id="abordagem" aria-labelledby="t-abordagem">
-  <span class="etq rv">Minha abordagem</span>
-  <h2 class="rv tit" id="t-abordagem"><span class="pal"><span style="--i:0">Vender</span></span> <span class="pal"><span style="--i:1">é</span></span> <span class="pal"><span style="--i:2"><em>método.</em></span></span></h2>
-  <ol class="frentes">
-    <li class="frente rv" style="--i:0"><span class="frente-n" aria-hidden="true">01</span><span class="frente-t">Técnica</span></li>
-    <li class="frente rv" style="--i:1"><span class="frente-n" aria-hidden="true">02</span><span class="frente-t">Energia</span></li>
-    <li class="frente rv" style="--i:2"><span class="frente-n" aria-hidden="true">03</span><span class="frente-t">Resiliência</span></li>
-  </ol>
-  <blockquote class="frentes-cit rv"><p>“Técnica sem energia não fecha, e energia sem resiliência não dura.”</p><cite>No Instagram, 11/12/2026</cite></blockquote>
-</section>
-
-<section class="sec tom-b" id="funil" aria-labelledby="t-funil">
-  <span class="etq rv">O funil</span>
-  <h2 class="rv tit" id="t-funil"><span class="pal"><span style="--i:0">Onde</span></span> <span class="pal"><span style="--i:1">a</span></span> <span class="pal"><span style="--i:2">venda</span></span> <span class="pal"><span style="--i:3"><em>escapa?</em></span></span></h2>
-  <p class="fun-cit rv">“Quem conhece o próprio funil sabe exatamente onde está perdendo venda.”</p>
-  <fieldset class="funil rv" style="--n:4">
-    <legend class="fun-leg">Toque na etapa do seu funil</legend>
-    <input class="fun-r" type="radio" name="fun-funil" id="fun-funil-0" value="0" checked><label class="fun-et" for="fun-funil-0" style="--i:0"><span class="fun-n" aria-hidden="true">01</span><span class="fun-nome">Atendimento</span></label>
-    <input class="fun-r" type="radio" name="fun-funil" id="fun-funil-1" value="1"><label class="fun-et" for="fun-funil-1" style="--i:1"><span class="fun-n" aria-hidden="true">02</span><span class="fun-nome">Reunião</span></label>
-    <input class="fun-r" type="radio" name="fun-funil" id="fun-funil-2" value="2"><label class="fun-et" for="fun-funil-2" style="--i:2"><span class="fun-n" aria-hidden="true">03</span><span class="fun-nome">Proposta</span></label>
-    <input class="fun-r" type="radio" name="fun-funil" id="fun-funil-3" value="3"><label class="fun-et" for="fun-funil-3" style="--i:3"><span class="fun-n" aria-hidden="true">04</span><span class="fun-nome">Fechamento</span></label>
-    <div class="fun-ps">
-      <div class="fun-p" data-i="0">
-        <p class="fun-p-tit"><span class="fun-n" aria-hidden="true">01</span> No atendimento</p>
-        <ul class="fun-lista"><li>Repertório e segurança em cada conversa</li></ul>
-        <p class="fun-frase">“Eu respiro, ajusto a abordagem, escuto mais e volto para o jogo.”</p>
-        <a class="bt fun-bt" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20melhorar%20a%20etapa%20de%20atendimento." target="_blank" rel="noopener">Falar do meu atendimento <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
-      </div>
-      <div class="fun-p" data-i="1">
-        <p class="fun-p-tit"><span class="fun-n" aria-hidden="true">02</span> Do atendimento à reunião</p>
-        <ul class="fun-lista"><li>Quantos atendimentos viram reunião, semana a semana</li></ul>
-        <p class="fun-frase">“Cliente que não aprovava ontem pode aprovar amanhã. Revisita sua carteira.”</p>
-        <a class="bt fun-bt" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20levar%20mais%20atendimentos%20para%20a%20reuni%C3%A3o." target="_blank" rel="noopener">Falar das minhas reuniões <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
-      </div>
-      <div class="fun-p" data-i="2">
-        <p class="fun-p-tit"><span class="fun-n" aria-hidden="true">03</span> Na proposta</p>
-        <ul class="fun-lista"><li>Contorno das objeções mais recorrentes</li><li>Argumentação e capacidade de conversão</li></ul>
-        <p class="fun-frase">“O objetivo vai além de apresentar técnicas de vendas.”</p>
-        <a class="bt fun-bt" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20melhorar%20a%20etapa%20de%20proposta." target="_blank" rel="noopener">Falar das minhas propostas <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
-      </div>
-      <div class="fun-p" data-i="3">
-        <p class="fun-p-tit"><span class="fun-n" aria-hidden="true">04</span> No fechamento</p>
-        <ul class="fun-lista"><li>Presença até o último contato</li><li>Não desistir no primeiro obstáculo</li></ul>
-        <p class="fun-frase">“Se hoje está difícil, continua. O próximo ‘sim’ pode estar na próxima conversa.”</p>
-        <a class="bt fun-bt" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20melhorar%20a%20etapa%20de%20fechamento." target="_blank" rel="noopener">Falar do meu fechamento <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
-      </div>
-    </div>
-  </fieldset>
-</section>
-
-<section class="sec lado-d" id="conteudo" aria-labelledby="t-conteudo">
-  <span class="etq rv">Para assistir</span>
-  <h2 class="rv tit" id="t-conteudo"><span class="pal"><span style="--i:0">O</span></span> <span class="pal"><span style="--i:1">que</span></span> <span class="pal"><span style="--i:2">eu</span></span> <span class="pal"><span style="--i:3"><em>publico.</em></span></span></h2>
-  <ul class="videos">
-    <li class="rv">
-      <a class="video" href="https://www.instagram.com/p/DhGczmOE8Wv/" target="_blank" rel="noopener">
-        <span class="mini"><img src="assets/arte-2027.webp" alt="" width="720" height="900" loading="lazy" decoding="async"></span>
-        <span class="video-txt"><span class="tipo">Instagram · Carrossel</span><strong class="video-nome">“2027 vai ser o ano de quem vende bem.”</strong></span>
-        <i class="vai" aria-hidden="true"></i>
-      </a>
-    </li>
-    <li class="rv">
-      <a class="video" href="https://www.instagram.com/p/DgdW8tYsRx8/" target="_blank" rel="noopener">
-        <span class="mini"><img src="assets/post-lideranca.webp" alt="" width="720" height="900" loading="lazy" decoding="async"></span>
-        <span class="video-txt"><span class="tipo">Instagram · Post</span><strong class="video-nome">“Equipe fraca nem sempre é problema de vendedor. Às vezes, é falta de liderança.”</strong></span>
-        <i class="vai" aria-hidden="true"></i>
-      </a>
-    </li>
-    <li class="rv">
-      <a class="video" href="https://www.instagram.com/reel/DhGlZGMzlKO/" target="_blank" rel="noopener">
-        <span class="mini"><img src="assets/reel-funil.webp" alt="" width="720" height="900" loading="lazy" decoding="async"></span>
-        <span class="video-txt"><span class="tipo">Instagram · Reel</span><strong class="video-nome">“Gestão não é cobrar meta no fim do mês. Gestão é olhar o funil.”</strong></span>
-        <i class="vai" aria-hidden="true"></i>
-      </a>
-    </li>
-  </ul>
-</section>
-
-<section class="sec tom-b" id="eventos" aria-labelledby="t-eventos">
-  <span class="etq rv">Com o time</span>
-  <h2 class="rv tit" id="t-eventos"><span class="pal"><span style="--i:0">Momentos</span></span> <span class="pal"><span style="--i:1">de</span></span> <span class="pal"><span style="--i:2"><em>2026.</em></span></span></h2>
-  <ol class="evs">
-    <li class="ev rv" style="--i:0"><span class="ev-q">out/26</span><div class="ev-c"><strong class="ev-nome">Encontro de Líderes</strong><p class="ev-txt">“Dias que não deixaremos para trás.”</p></div></li>
-    <li class="ev rv ev-mesmo" style="--i:1"><span class="ev-q" aria-hidden="true">out/26</span><div class="ev-c"><strong class="ev-nome">Clube dos Campeões</strong><p class="ev-txt">Os campeões de vendas do trimestre numa manhã de reconhecimento, troca e aprendizado, no Estádio Mané Garrincha.</p></div></li>
-    <li class="ev rv" style="--i:2"><span class="ev-q">nov/26</span><div class="ev-c"><strong class="ev-nome">Sextas de role play</strong><p class="ev-txt">Toda semana, sessões com o time simulando situações reais de atendimento e negociação.</p></div></li>
-  </ol>
-</section>
-
-<section class="sec lado-d" id="galeria" aria-labelledby="t-galeria">
-  <span class="etq rv">Galeria</span>
-  <h2 class="rv tit" id="t-galeria"><span class="pal"><span style="--i:0">Fora</span></span> <span class="pal"><span style="--i:1">do</span></span> <span class="pal"><span style="--i:2"><em>escritório.</em></span></span></h2>
-  <ul class="galeria rv" tabindex="0" aria-label="Fora do escritório.">
-    <li class="gal-item"><figure><img src="assets/estudio-relogio.webp" alt="Gustavo Cavalcante de camiseta branca, ajustando o relógio no pulso, num estúdio de madeira escura." width="800" height="1000" loading="lazy" decoding="async"><figcaption>“Posicionamento, propósito e resultado.”</figcaption></figure></li>
-    <li class="gal-item"><figure><img src="assets/estudio-banqueta.webp" alt="Gustavo Cavalcante de camiseta preta, sentado numa banqueta, olhando para o lado, com os braços cruzados." width="600" height="750" loading="lazy" decoding="async"><figcaption>Ensaio de estúdio</figcaption></figure></li>
-  </ul>
-</section>
-
-<section class="sec tom-b" id="sobre" aria-labelledby="t-sobre">
-  <span class="etq rv">Quem sou eu</span>
-  <h2 class="rv tit sobre-tit" id="t-sobre"><span class="pal"><span style="--i:0">Cultura</span></span> <span class="pal"><span style="--i:1">é</span></span> <span class="pal"><span style="--i:2">o</span></span> <span class="pal"><span style="--i:3">que</span></span> <span class="pal"><span style="--i:4">você</span></span> <span class="pal"><span style="--i:5"><em>tolera.</em></span></span></h2>
-  <p class="sobre-ab rv">Hoje lidero um time de vendas no mercado imobiliário.</p>
-  <p class="sobre-txt rv">Enquanto líder, minha missão maior não é só bater meta. É desenvolver pessoas: mostrar o caminho e acompanhar cada uma até ela se desenvolver.</p>
-  <p class="sobre-txt rv">No time de vendas, cultura não está no quadro de valores. Quem você promove, quem você corrige e quem você não corrige ensina o time como as coisas funcionam.</p>
-  <p class="sobre-txt rv">Sou movido por desafios, apaixonado por pessoas e comprometido com aquilo que me proponho a fazer.</p>
-  <p class="sobre-dest rv">“Todo dia. Um pouco de cada vez. Com Deus à frente.”</p>
-  <div class="sobre-fatos rv"><span class="tipo">Meu compromisso diário</span><ul><li>Treinar</li><li>Trabalhar</li><li>Liderar meu time</li><li>Voltar pra casa sabendo que fiz minha parte</li></ul></div>
-</section>
-
-<section class="sec lado-d" id="redes" aria-labelledby="t-redes">
-  <span class="etq rv">Redes</span>
-  <h2 class="rv tit" id="t-redes"><span class="pal"><span style="--i:0">O</span></span> <span class="pal"><span style="--i:1">dia</span></span> <span class="pal"><span style="--i:2">a</span></span> <span class="pal"><span style="--i:3">dia</span></span> <span class="pal"><span style="--i:4"><em>por</em></span></span> <span class="pal"><span style="--i:5"><em>lá.</em></span></span></h2>
-  <ul class="redes">
-    <li class="rv">
-      <a class="rede" href="https://www.instagram.com/gustavocavalcantef/" target="_blank" rel="noopener">
-        <span class="rede-v">@gustavocavalcantef</span>
-        <span class="rede-n">Instagram</span>
-        <i class="vai" aria-hidden="true"></i>
-      </a>
-    </li>
-  </ul>
-</section>
-
-<nav class="idx" id="idx" aria-label="Partes da página">
-  <div class="idx-trilho">
-    <i class="idx-pil" aria-hidden="true"></i>
-    <a href="#topo" data-sec="topo"><i></i><span>Início</span></a>
-    <a href="#links" data-sec="links"><i></i><span>Links</span></a>
-    <a href="#numeros" data-sec="numeros"><i></i><span>Números</span></a>
-    <a href="#mentoria-vendas" data-sec="mentoria-vendas"><i></i><span>Mentoria</span></a>
-    <a href="#mentoria-lideres" data-sec="mentoria-lideres"><i></i><span>Líderes</span></a>
-    <a href="#abordagem" data-sec="abordagem"><i></i><span>Abordagem</span></a>
-    <a href="#funil" data-sec="funil"><i></i><span>Funil</span></a>
-    <a href="#conteudo" data-sec="conteudo"><i></i><span>Conteúdo</span></a>
-    <a href="#eventos" data-sec="eventos"><i></i><span>Eventos</span></a>
-    <a href="#galeria" data-sec="galeria"><i></i><span>Galeria</span></a>
-    <a href="#sobre" data-sec="sobre"><i></i><span>Trajetória</span></a>
-    <a href="#redes" data-sec="redes"><i></i><span>Redes</span></a>
-  </div>
-</nav>
-
-</div>
-
-<section class="cf lado-d" id="falar" aria-labelledby="t-falar">
-  <i class="cf-anel" aria-hidden="true"></i>
-  <h2 class="rv tit cf-tit" id="t-falar"><span class="pal"><span style="--i:0">O</span></span> <span class="pal"><span style="--i:1">seu</span></span> <span class="pal"><span style="--i:2">próximo</span></span> <span class="pal"><span style="--i:3"><em>passo.</em></span></span></h2>
-  <a class="bt cf-bt rv" href="https://wa.me/5561981560099?text=Ol%C3%A1%2C%20Gustavo!%20Li%20a%20sua%20p%C3%A1gina%20at%C3%A9%20o%20fim%20e%20quero%20marcar%20uma%20conversa." target="_blank" rel="noopener">Marcar uma conversa <svg class="seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
-  <p class="cf-num rv">(61) 98156-0099</p>
-</section>
-
 </main>
 
-<footer class="rod">
-  <div class="rod-nome" aria-hidden="true" style="--rod-k:0.1097"><span>Gustavo Cavalcante</span></div>
-  <p class="rod-adv" aria-hidden="true">Vendas e&nbsp;liderança de&nbsp;times</p>
-  <div class="rod-linha">
-    <span>Gustavo Cavalcante</span>
-    <span>Página de apresentação. Só vira oficial com a aprovação do Gustavo.</span>
-  </div>
-  <div class="rod-fim"><span>© Gustavo Cavalcante</span></div>
+<footer id="pe">
+  <p class="nome">Gustavo<br>Cavalcante</p>
+  <p>Mentoria de vendas e gestão comercial.<br>Formato e valores, direto com ele.</p>
+  <p><a href="https://www.instagram.com/gustavocavalcantef/" target="_blank" rel="noopener">Instagram @gustavocavalcantef</a><br><a href="painel/">Painel do Gustavo</a></p>
 </footer>
 
-<!-- lk:fim -->
-</div>
-
-<script src="js/dados.js?v=c62d5096" defer></script>
-<script src="js/monta.js?v=802bb99e" defer></script>
-<script src="js/main.js?v=3d047e17" defer></script>
+<dialog id="folha" aria-labelledby="folha-t"><h3 id="folha-t"></h3><p id="folha-p"></p><ul id="folha-l"></ul><p id="folha-n"></p><button type="button" id="fecha">Fechar</button></dialog>
+<script src="carga.js" defer></script>
+<script src="dados.js" defer></script>
+<script src="pagina.js?v=p1" defer></script>
 </body>
 </html>
